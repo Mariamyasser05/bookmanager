@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ass7</title>
+<link rel="stylesheet" href="csss.css">
+<link rel="stylesheet" href="all.min.css">
+<link rel="stylesheet" href="bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+   
+       <div id="first " class="container-fluid ">
+    <h1 > book management </h1>
+<div class="input-group p-0 ms-4 ms-0 ps-0">
+  <span style="height: 40px;" class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
+  <input type="text" class="form-control " id="Search1" style="width: 400px !important; flex: none; height: 40px;" placeholder="Search...">
+</div>
+</div>
+
+<div class="container-fluid cont">
+<form id="form">
+  <div class="mb-3">
+    <label for="id" class="form-label">id</label>
+    <input type="number" class="form-control" id="id" aria-describedby="id">
+    
+  </div>
+  <div class="mb-3">
+    <label for="title" class="form-label">title</label>
+    <input type="text" class="form-control" id="title">
+  </div>
+  <div class="mb-3">
+     <label for="author" class="form-label">author</label>
+    <input type="text" class="form-control" id="author">
+  </div>
+  <div class="mb-3">
+     <label for="pages" class="form-label">Pages</label>
+    <input type="number" class="form-control" id="pages">
+  </div>
+  <div class="mb-3">
+     <label for="description" class="form-label">description</label>
+    <textarea style="width: 400px;"  class="form-control" id="description"></textarea>
+  </div>
+ <button id="update" type="button" class="btn btn-warning">update book</button>
+  <button id="submit" type="submit" class="btn btn-primary">Submit</button>
+  <button id="clear" type="reset" class="btn btn-danger">clear</button>
+</form>
+<div id="c">
+<section class="list container-fluid ">
+  <h2> Book list</h2>
+<table>
+
+  <thead>
+
+    <tr>
+
+      <td>Book ID</td>
+      <td>title</td>
+      <td> author</td>
+      <td>pages</td>
+      <td>action</td>
+    </tr>
+  </thead>
+
+  <tbody id="body">
+
+
+
+  </tbody>
+</table>
+
+</section>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+
+
+    <script src="bootstrap.min.js"></script>
+    <script src="js.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+h1 {
+    font-size: 24px !important;
+    color: rgb(79, 70, 229) !important;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+input {
+    width: 400px !important;
+}
+div.cont{
+    background-color: #F3F4F6;
+    margin-top: 40px;
+   min-height: 100vh;
+
+}
+section.list{
+    background-color: white !important;
+    margin-top: 40px;
+    height: 700px;
+     width: 95vw;
+     border-radius: 5px;
+ 
+}
+
+section.list thead{
+    background-color:#F3F4F6 ;
+}
+table{
+    width: 90vw;
+}
+div#c{
+display: flex;
+justify-content: center;
+}
